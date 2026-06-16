@@ -1,5 +1,7 @@
 // models/index.js
+
 'use strict';
+require('dotenv').config();
 
 const fs = require('fs');
 const path = require('path');
@@ -13,14 +15,20 @@ const db = {};
 if (process.env.DB_NAME) {
   config.database = process.env.DB_NAME;
 }
+
 if (process.env.DB_USER) {
   config.username = process.env.DB_USER;
 }
-if (process.env.DB_PASS) {
-  config.password = process.env.DB_PASS;
+
+if (process.env.DB_PASSWORD) {
+  config.password = process.env.DB_PASSWORD;
 }
+
 if (process.env.DB_HOST) {
   config.host = process.env.DB_HOST;
+}
+if (process.env.DB_PORT) {
+  config.port = process.env.DB_PORT;
 }
 // ============================================
 

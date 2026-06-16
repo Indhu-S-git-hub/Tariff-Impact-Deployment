@@ -1,3 +1,4 @@
+require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
 const { sequelize } = require("./models");
@@ -6,7 +7,10 @@ const { sequelize } = require("./models");
 const metadataRoutes = require("./src/routes/metadata");
 
 const app = express();
-const PORT = 8080;
+
+
+const PORT = process.env.PORT || 8080;
+
 
 /* =========================
    MIDDLEWARE5
@@ -35,7 +39,7 @@ sequelize
   .then(() => {
     console.log("✅ Database synced");
     app.listen(PORT, () => {
-      console.log(`🚀 Server running at http://localhost:${PORT}`);
+      console.log(`🚀 Server running on port ${PORT}`);
       console.log(`✓ Metadata API: http://localhost:${PORT}/api/metadata`);
     });
   })

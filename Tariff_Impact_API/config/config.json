@@ -1,7 +1,7 @@
 {
   "development": {
     "username": "root",
-    "password": "102006",
+    "password": "Indhu123@",
     "database": "trump_tariff",
     "host": "127.0.0.1",
     "dialect": "mysql"
@@ -14,10 +14,11 @@
     "dialect": "mysql"
   },
   "production": {
-    "username": "root",
-    "password": null,
-    "database": "database_production",
-    "host": "127.0.0.1",
+    "username": "",
+    "password": "",
+    "database": "",
+    "host": "",
+    "port": 3306,
     "dialect": "mysql"
   }
 }
